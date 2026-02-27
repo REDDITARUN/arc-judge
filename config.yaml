@@ -1,0 +1,31 @@
+stages:
+  force_vote_after: 5  # allow free discussion for N rounds, then force a vote
+  understanding:
+    max_rounds: 10
+  planning:
+    max_rounds: 10
+  execution:
+    max_rounds: 10
+
+models:
+  max_tokens: 32000   # max output tokens per LLM call (includes thinking for Claude)
+  claude:
+    model: "claude-opus-4-6"
+    thinking: "adaptive"
+    effort: "medium"
+  gemini:
+    model: "gemini-3.1-pro-preview"
+    thinking_level: "MEDIUM"
+  gpt:
+    model: "gpt-5.1"
+    reasoning_effort: "medium"
+
+context:
+  include_images: true
+  include_decoded: true
+  include_encoded: true
+  image_cell_size: 40  # pixels per grid cell in rendered images
+
+dataset:
+  version: "arc-agi-1"
+  data_path: "./ARC-AGI/data"

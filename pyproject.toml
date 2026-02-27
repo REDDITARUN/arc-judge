@@ -1,0 +1,26 @@
+[project]
+name = "arc-judge"
+version = "0.1.0"
+description = "Collaborative multi-LLM solver for ARC-AGI using Claude, Gemini, and GPT with direct SDK calls"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.40",
+    "openai>=1.50",
+    "google-genai>=1.0",
+    "matplotlib>=3.9",
+    "Pillow>=10.0",
+    "numpy>=1.26",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0",
+    "rich>=13.0",
+]
+
+[project.scripts]
+arc-judge = "src.main:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["src*"]

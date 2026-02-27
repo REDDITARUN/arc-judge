@@ -1,0 +1,30 @@
+# Secrets
+.env
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+
+# Datasets (large, cloned separately)
+ARC-AGI/
+ARC-AGI-2/
+
+# Results (local runs)
+results/
+archive/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Misc
+*.log
